@@ -1,0 +1,8 @@
+<template>
+    <lightning-card  title="Two Way Data Binding" icon-name="Standard:account">
+        <h1 class="slds-p-around_medium slds-m-around_medium"> My FirstName is:{FirstName}</h1>
+        <h1 class="slds-p-around_medium slds-m-around_medium"> My FUllName is: {FullName}</h1>
+        <lightning-input label="Enter Last Name :" onchange={handleChange} class="slds-p-around_medium slds-m-around_medium"></lightning-input>
+        <lightning-button variant="brand" label='To Display FUll NAME' onclick={handleClick} class="slds-p-around_medium slds-m-around_medium"></lightning-button>"
+    </lightning-card>
+</template>

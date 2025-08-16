@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="JOSN/Object Implemention" icon-name="custom:custom42">
+        <template for:each={Person} for:item="item">
+            <div key={item.Id}>
+                {Person.FirstName}<br>
+            </div>
+    </template>
+    </lightning-card>  
+</template>
